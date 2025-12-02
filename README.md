@@ -55,6 +55,7 @@ You can assume that if `key` was found in the reading then there will be at leas
 ```
     public List<WordDouble> getSimilar(String key, int n)
 ```
+You'll likely eed to look at the `WordDouble` class in the project as you write `getSimilar`.
 
 ### JUnit tests
 
