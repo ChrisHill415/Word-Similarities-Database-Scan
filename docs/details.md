@@ -41,9 +41,7 @@ The `--wait` command means that whenever `git` opens something in VS Code for yo
 
 # Implementing the DBSCAN algorithm
 
-DBSCAN was explained in class, but the key concepts are defined below. As you read this explanation, think about what helper methods might be useful and that correspond to the steps here. In general,
-if you find yourself writing the same code of several lines in more than one place, that's another
-candidate for a helper method.
+DBSCAN was explained in class, but the key concepts are defined below. As you read this explanation, think about what helper methods might be useful and that correspond to the steps here. In general, if you find yourself writing the same code of several lines in more than one place, that's another candidate for a helper method.
 
 ## Finding Clusters/Regions with core points
 
@@ -53,22 +51,22 @@ each person/point `p`:
 
 1. If the point/person `p` has already been visited, skip it, otherwise proceed to next steps.
 2. Find the `Set<Person201>` points/people that are with `epsilon` of `p`. If this set has
-a size greater than or equal to `minPoints` it's a cluster and you'll continue with the next step. If
-the set has a size less than `minPoints` the continue iterating over all point/person objects.
-3. Expand the cluster/region as explained below. The expanded cluster is a `Set<Person201>` started
-in step 2 and possibly expanded. This `Set<Person201>` object is added to the `List` that's returned
-from `getClusters`.
+a size greater than or equal to `minPoints` it's a cluster and you'll continue with the next step. If the set has a size less than `minPoints` then continue iterating over all point/person objects.
+3. Expand the cluster/region as explained below. The expanded cluster is a `Set<Person201>` started in step 2 and then possibly expanded. This `Set<Person201>` possibly expanded object is added to the `List` that will be returned from `getClusters`.
 
 ## Expanding a cluster
 
-You'll likely write a helper method to expand the `Set<Person201>` object that has at least `minPoints` elements as described above in step 2. At least one of the elements in this set is a core point, but there may be more core points. Conceptually the following steps constitue expanding the cluster;
+You'll likely write a helper method to expand the `Set<Person201>` object/cluster that has at least `minPoints` elements as described above in step 2. At least one of the elements in this set is a core point, but there may be more core points. Conceptually the following steps constitue expanding the cluster;
 
 1. Check every point `p` in the cluster to see if its epsilon-neighborhood has at least `minPoints` in it (there is at least one such point). If so, then `p` is a core point, add it to a queue of core points to be processed. The queue _only contains_ core points. All points in the initial cluster are marked as 
 visited: they are either core points (added to queue) or border/fringe points (in the cluster).
-2. While the queue has any elements (like breadth-first-search) dequeue an element, say `p`. Find the epsilon neighborhood of `p`. Every point `q` in this neighborhood should be added to the cluster being expanded (and marked as visited). Each point `q` in this neighborhood should also be checked to see if it's a core point (at least `minPoints` elements in its epsilon-neighborhood). If one of the points in epsilon neighborhood of `q` is a core point, add it to the queue.
+2. While the queue has any elements (like breadth-first-search) dequeue an element, say `p`. Find the epsilon neighborhood of `p`. 
+Every point `q` in this neighborhood should be added to the cluster being expanded (and marked as visited). Each point `q` in this 
+neighborhood should also be checked to see if it's a core point (at least `minPoints` elements in its epsilon-neighborhood). 
+If one of the points in epsilon neighborhood of `q` is a core point, add it to the queue _if it hasn't been visited_. 
 
 The summary: to expand a cluster, first find all the core points in the cluster and add them to a queue. While the queue has elements, dequeue one, find it's epsilon neighborhood. The points in this neighborhood become part of the cluster being expanded. Each point in the neighborhood is checked to see
-if it's a core point. If it is? It's added to the queue of core points.
+if it's a core point. If it is (_and not visited_)? It's added to the queue of core points.
 
 ## Summary 
 
