@@ -103,7 +103,8 @@ in your browser.
 
 ## Analysis
 
-You will *NOT* submit answers to these questions, but the questions and information could be something you'll see on the final.
+You will *NOT* submit answers to these questions, but the questions and information could be something you'll see on the final. You **will need to fill out 
+a form** describing what you consulted in completing this assignment and how (if at all) you used LLMs. 
 
 
 **Question 1.** 
