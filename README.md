@@ -104,7 +104,7 @@ in your browser.
 ## Analysis
 
 You will *NOT* submit answers to these questions, but the questions and information could be something you'll see on the final. You **will need to fill out 
-a form** describing what you consulted in completing this assignment and how (if at all) you used LLMs. 
+a form** describing what you consulted in completing this assignment and how (if at all) you used LLMs. [The form is linked here](https://forms.office.com/r/3aFh2THspn).
 
 
 **Question 1.** 
@@ -127,6 +127,12 @@ a border/fringe point in the DBSCAN algorithm and code.
 
 Push your code to Git. Do this often. To submit:
 
-1. Submit your code on gradescope to the autograder. If you are working with a partner, refer to [this document](https://docs.google.com/document/d/e/2PACX-1vREK5ajnfEAk3FKjkoKR1wFtVAAEN3hGYwNipZbcbBCnWodkY2UI1lp856fz0ZFbxQ3yLPkotZ0U1U1/pub) for submitting to Gradescope with a partner. 
+Submit your code on gradescope to the autograder. If you are working with a partner, refer to [this document](https://docs.google.com/document/d/e/2PACX-1vREK5ajnfEAk3FKjkoKR1wFtVAAEN3hGYwNipZbcbBCnWodkY2UI1lp856fz0ZFbxQ3yLPkotZ0U1U1/pub) for submitting to Gradescope with a partner. 
+
+Points:
+
+1. `FindSimilarities` is 12 points
+2. `DBScanClusters` is 12 points
+3. Fillout the LLM/Example form is 4 points.
 
 
