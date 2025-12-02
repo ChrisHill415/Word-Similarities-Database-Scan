@@ -47,7 +47,7 @@ If you do ask an LLM, you must document the code contributions of the LLM in [th
 
 ### Finding Semantically Similar words
 
-The method below uses instance variables to find the embedding vector for `key` (if that
+The method below will use instance variables to find the embedding vector for `key` (if that
 exists) and the finds the closest `n` words to `key` using cosine similarity (use the library
 method in `VectorUtils.cosineSimilarity`).
 
