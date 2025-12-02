@@ -55,7 +55,10 @@ You can assume that if `key` was found in the reading then there will be at leas
 ```
     public List<WordDouble> getSimilar(String key, int n)
 ```
-You'll likely eed to look at the `WordDouble` class in the project as you write `getSimilar`.
+You'll likely want/need to look at the `WordDouble` class in the project as you write `getSimilar`. If you decide to sort `WordDouble` objects
+based on the `double` value 
+of the field `measure` you will find it **extremely helpful** to use the `Double.compare` comparator that compares `double` values and returns an `int` value 
+that all comparators must return based on comparing `double` values.
 
 ### JUnit tests
 
