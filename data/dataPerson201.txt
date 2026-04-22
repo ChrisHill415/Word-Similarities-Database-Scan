@@ -319,3 +319,99 @@ blah,35.676,139.650,Alpaca
 claire,51.507,0.128,Devil's Pizzeria
 mayah,36.150,-79.140,Szechuan Mansion Hotpot
 sandith,36.090,79.890,Cosmic Cantina
+Abigael,-1.3527,36.6699,Kabab and Curry
+Addison,39.9042,116.407,Monuts
+Alex,40.7886495,-74.5300407,Cosmic Cantina
+Alexandra,32.5712742,-84.9379077,Elmo's Diner
+Alvin,31.2983,120.5832,Szechuan Mansion Hotpot
+Angela,36.01,-78.92,Genji
+Anika,37.5239,121.967,Juju
+Annie,33.782118,-118.353517,Monuts
+Apollo,26.603434053558086,-80.36310005460788,Kiichi Ramen
+Arnav,22.27,114.16,Subway
+Asher,80.0,-32.8858,Devil's Pizzeria
+Ben,42.57964,-83.28588,Chipotle
+Benjamin,41.3526,73.0084,Szechuan Mansion Hotpot
+Brendan Ritchey,32.2667,-110.8784,Cosmic Cantina
+Brianna,-17.214623992033246,-70.94149859052358,Playa Bowls
+Bryan,40.2547,-74.7908,Chicken Bee
+Carlota,25.6937,80.1628,Cosmic Cantina
+Charles,36.007848,-78.922326,Alpaca
+Cheri,8.991994,-79.531666,Alpaca
+Cho,39.2989,76.8404,Szechuan Mansion Hotpot
+Claire Ziemba,28.29738,-81.57007,Monuts
+Corbin,37.453,122.1817,Juju
+Dana,41.2728,72.4835,Mad Hatter Cafe
+Dani,36.0079383,-78.922319,Alpaca
+Daniel,116.3969921072894,39.91848141642785,Subway
+Daniel,50.8205,0.1221,Juju
+Deep,31.3275,-85.844,Alpaca
+Dev,35.111,-80.763,Alpaca
+Dylan Yang,43.5627,-79.6475,Szechuan Mansion Hotpot
+Dylan,40.4416,-80.0109,Juju
+Edward,36.0189,-78.9206,Alpaca
+Ella Jorgensen,32.96,117.2,Subway
+Ella,39.9637,82.9304,Mad Hatter Cafe
+Ellie,40.8965,73.9023,Juju
+Emily,32.9593,117.1887,Szechuan Mansion Hotpot
+Ethan,35.9956,-78.9002,Alpaca
+Ethan,78.2253,-15.6256,Subway
+Gabriela,36.007851,-78.922333,Alpaca
+Grace,35.7728379,-78.8996505,Dain's Place
+Grace,44.86945,-93.13286,Monuts
+Grady McCarter,37.4351,-122.1558,Juju
+Gretchen,78.2253,-15.6256,Subway
+Griffin,37.7719,-122.4364,Cosmic Cantina
+Harjyot,36.0098,-78.9225,Subway
+Jake,78.2253,-15.6256,Subway
+Jake,78.2253,-15.6256,Subway
+Jeffrey,42.08701,-71.40776,Juju
+Jennifer,34.1527,-81.1994,Szechuan Mansion Hotpot
+Joanie,42.57343639827305,-83.24937610201454,Subway
+Joaquin,-33.1942,-70.32,Kiichi Ramen
+Joon,40.02056,-83.06639,Kiichi Ramen
+Josh,37.976,122.5347,Dain's Place
+Julian,27.7218,-82.405,Elmo's Diner
+Justin,29.7035,95.4681,Juju
+Kabir,40.5225,79.8827,Lime and Lemon
+Kailu,33.95438,-117.56762,Panera
+Kaixiang,40.8617,-73.9879,Subway
+Kaixiang,40.8617,-73.9879,Subway
+KB,35.671012,-105.919404,Guasaca
+Kevin,31.1415,121.4379,Alpaca
+Korean_guy,37.50015778854964,127.01093759674661,Panera
+Lachlan,2999.1342,-78.3134,Cosmic Cantina
+LailaH,39.9629,75.1595,Metro 8 Steakhouse
+Lila,26.0765,80.2521,Alpaca
+Lily,37.452879,-122.191114,Szechuan Mansion Hotpot
+Lizzie,31.140856,121.437494,Szechuan Mansion Hotpot
+Marcos,42.323498,-71.325021,Kiichi Ramen
+Matthew,36.0188,-78.9209,Banh's Cuisine
+Meena,47.5175,-120.4671,Kiichi Ramen
+Mercy,-39.055705,174.094326,Subway
+Meshack,36.00784,-78.92236,Alpaca
+Michael,37.5577586863,-77.45402136,Alpaca
+Mike,31.2304,121.4737,Szechuan Mansion Hotpot
+Namo,35.9956,-78.9002,The Tavern
+Nastia,35.9138,78.9868,Parizade
+Natalie Lai,35.9956,78.9002,Dain's Place
+Owen,41.27,73.77,Dain's Place
+Owen,41.27,73.77,Dain's Place
+Pogba,28.561367291701156,77.15747162489372,Elmo's Diner
+Rafael,-23.5558,-46.6396,Alpaca
+Ruben,36.9741,-122.0288,Alpaca
+Rumi,14.5933,120.9747,Szechuan Mansion Hotpot
+Ryan,58.3048,-134.4291,Alpaca
+Samantha,78.2253,-15.6256,Subway
+Shreya,36.010502,-78.921654,Elmo's Diner
+Sofia,39.9792,-86.1194,Alpaca
+Stephen,40.88134,-74.0438,Cosmic Cantina
+Susan,33.3947,81.7596,Szechuan Mansion Hotpot
+Suvas,40.294186,-74.727503,Juju
+Sydney,34.1699,-77.8938,Juju
+Taili,42.443,71.2333,Juju
+Tarik,37.5779,122.3481,Juju
+Tom,35.805,-78.8674,Szechuan Mansion Hotpot
+Trinity,35.69917,81.2875,Szechuan Mansion Hotpot
+Varfun ,30.3339,78.0307,Juju
+Victor,42.701,23.332,Zenfish Poke Bar

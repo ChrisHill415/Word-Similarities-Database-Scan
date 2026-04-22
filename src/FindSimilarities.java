@@ -3,7 +3,7 @@ import java.util.*;
 
 /**
  * @author PUT YOUR NAME HERE
- * @date Fall 2025, Compsci 201
+ * @date Spring 2026, Compsci 201
  * 
  * Find related words via cosine similarity
  * of associated word vectors

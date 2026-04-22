@@ -9,6 +9,7 @@
  * @version 3.1, Fall 2025, changed getters
  * to use names without a .get prefix and
  * update to be current with version of assignment
+ * @version 3.2 for use in Spring 2026, default constructor provided
  *
  */
 public class Person201 {

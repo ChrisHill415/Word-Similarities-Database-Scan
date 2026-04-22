@@ -3,7 +3,7 @@ import java.util.*;
 
 /**
  * @author PUT YOUR NAME HERE 
- * @date Fall 2025, Compsci 201
+ * @date Spring 2026, Compsci 201
  * 
  * Use the DBSCAN algorithm to find clusters of
  * geographic data
