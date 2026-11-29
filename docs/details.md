@@ -31,7 +31,7 @@ appropriately in instance variables to enable the next method to work as specifi
 
 You will find code to read a file using a Scanner in the `Person201Utilities` class that's been copied into this project from the P0 project, as well as in *P3:DNABenchmark.dnaFromScanner*. We ask that you use these as a model for writing your reading code rather than asking an LLM to write it. 
 
-If you do ask an LLM, you must document the code contributions of the LLM in [this form](https://forms.office.com/r/qTMLTpjU4p).
+If you do ask an LLM, you must document the code contributions of the LLM in [this form](https://forms.cloud.microsoft/r/i8Xnk45Njb).
 
 
 ### Finding Semantically Similar words
