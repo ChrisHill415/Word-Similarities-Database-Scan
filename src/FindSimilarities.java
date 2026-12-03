@@ -10,9 +10,10 @@ import java.util.*;
  */
 
 public class FindSimilarities {
+    Map<String,double[]> map;
 
     public FindSimilarities(){
-        // initialize appropriate instance variables
+        map = new TreeMap<>();
     }
 
     /**
@@ -23,7 +24,19 @@ public class FindSimilarities {
      * by closeness (closest first in returned list)
      */
     public List<WordDouble> getSimilar(String key, int n) {
-        return Collections.emptyList();
+        if(!map.containsKey(key)) return new ArrayList<>();
+
+        List<WordDouble> results = new ArrayList<>();
+        double[] keyVector = map.get(key);
+        
+        for(String k : map.keySet())
+        {
+            double x = VectorUtils.cosineSimilarity(keyVector,map.get(k));
+
+            results.add(new WordDouble(k,x));
+        }
+        results.sort((a,b)-> Double.compare(b.measure, a.measure));
+        return results.subList(0,n);
     }
     
     /**
@@ -39,7 +52,20 @@ public class FindSimilarities {
      * @throws IOException if file cannot be read
      */
     public void read(String fileName) throws IOException {
-        // write code 
+        
+        map = new TreeMap<>();
+        Scanner s = new Scanner(new File(fileName));
+        while(s.hasNextLine())
+        {
+            String line = s.nextLine();
+            String[] data = line.split(",");
+            String word = data[0];
+            double[] nums = new double[data.length-1];
+            for(int i = 1; i <data.length; i++)
+            {
+                nums[i-1] = Double.parseDouble(data[i]);
+            }
+        }
     }
 
     public static void main(String[] args) throws IOException {
