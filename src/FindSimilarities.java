@@ -65,6 +65,7 @@ public class FindSimilarities {
             {
                 nums[i-1] = Double.parseDouble(data[i]);
             }
+            map.put(word,nums);
         }
     }
 
