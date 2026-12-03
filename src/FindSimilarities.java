@@ -25,12 +25,13 @@ public class FindSimilarities {
      */
     public List<WordDouble> getSimilar(String key, int n) {
         if(!map.containsKey(key)) return new ArrayList<>();
-
+        
         List<WordDouble> results = new ArrayList<>();
         double[] keyVector = map.get(key);
         
         for(String k : map.keySet())
         {
+            if(k.equals(key)) continue;
             double x = VectorUtils.cosineSimilarity(keyVector,map.get(k));
 
             results.add(new WordDouble(k,x));
